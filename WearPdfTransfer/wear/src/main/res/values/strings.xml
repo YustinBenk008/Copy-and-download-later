@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wear PDF Viewer</string>
+    <string name="no_pdfs">No hay PDFs recibidos</string>
+    <string name="received_pdfs">PDFs Recibidos</string>
+    <string name="view_pdf">Ver PDF</string>
+    <string name="page_format">Página %d de %d</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_loading">Error al cargar PDF</string>
+    <string name="new_pdf_received">Nuevo PDF recibido</string>
+</resources>
