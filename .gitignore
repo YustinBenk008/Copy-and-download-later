@@ -1,0 +1,60 @@
+```
+# Build system
+.gradle/
+build/
+target/
+
+# Android specific
+*.apk
+*.aar
+*.dex
+local.properties
+gradle-wrapper.properties
+
+# Java/Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.iws
+
+# Dependencies
+node_modules/
+libs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if included in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+```

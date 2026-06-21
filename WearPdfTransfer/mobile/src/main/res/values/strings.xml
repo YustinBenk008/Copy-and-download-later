@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wear PDF Transfer</string>
+    <string name="select_pdf">Seleccionar PDF</string>
+    <string name="no_connection">Sin conexión al reloj</string>
+    <string name="connected">Conectado al reloj</string>
+    <string name="sending">Enviando...</string>
+    <string name="success">Enviado con éxito</string>
+    <string name="error">Error en el envío</string>
+    <string name="recent_pdfs">PDFs recientes</string>
+    <string name="no_pdfs">No hay PDFs enviados recientemente</string>
+    <string name="file_too_large">Archivo demasiado grande</string>
+    <string name="permission_required">Permiso de almacenamiento requerido</string>
+</resources>
